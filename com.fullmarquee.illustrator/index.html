@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'">
+<title>全部框选</title>
+<link rel="stylesheet" href="panel.css?v=11">
+</head>
+<body>
+<main>
+  <div class="intro">
+    <svg width="76" height="54" viewBox="0 0 76 54" aria-hidden="true">
+      <rect x="4" y="6" width="54" height="41" rx="1" fill="#49aaff" fill-opacity=".08" stroke="#83c7ff" stroke-dasharray="3 2"/>
+      <circle cx="23" cy="23" r="9" fill="#70c1ff"/>
+      <path d="M30 38L39 22L48 38Z" fill="#70c1ff"/>
+      <rect x="51" y="13" width="20" height="18" rx="2" stroke="#adadb1" stroke-width="1.5" fill="#3d3d40"/>
+      <path d="M58 9v28" stroke="#83c7ff" stroke-dasharray="3 2"/>
+      <path d="M56 43l1.5 10 3-3 4.5-1Z" fill="white" stroke="#232323" stroke-linejoin="round"/>
+    </svg>
+    <div><strong>仅选框内对象</strong><p>贴边、跨边均不选</p></div>
+  </div>
+  <button id="start" type="button">
+    <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="1.5" y="2.5" width="13" height="11" stroke="currentColor" stroke-width="1.4" stroke-dasharray="3 2" fill="none"/><circle cx="8" cy="8" r="2.7" fill="currentColor"/></svg>
+    <span id="action">开始框选</span>
+  </button>
+  <div class="options">
+    <label title="在 Illustrator 画布中按 Alt + V 开始框选，关闭后恢复菜单按键"><input type="checkbox" id="hotkey" checked><span class="switch"></span>Alt + V</label>
+    <label><input type="checkbox" id="repeat"><span class="switch"></span>连续框选</label>
+  </div>
+  <div class="shortcuts">
+    <span><kbd>Shift</kbd> 加选</span><span><kbd>Alt</kbd> 减选</span><span><kbd>Esc</kbd> 退出</span>
+  </div>
+  <p id="note" role="status" aria-live="polite">按 Alt + V，松开按键后拖框。</p>
+  <small class="version">v1.2</small>
+</main>
+<script src="panel.js?v=12"></script>
+</body>
+</html>

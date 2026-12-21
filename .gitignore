@@ -1,0 +1,8 @@
+# 离线测试的本地编译产物（插件本体的两个 EXE 需要保留，不要忽略）
+/源码/Tests.exe
+/源码/KeyTests.exe
+*.pdb
+*.log
+
+.DS_Store
+Thumbs.db

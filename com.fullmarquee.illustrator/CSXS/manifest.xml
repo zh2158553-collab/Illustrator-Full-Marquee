@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="7.0" ExtensionBundleId="com.fullmarquee.illustrator" ExtensionBundleVersion="1.2.0" ExtensionBundleName="全部框选">
+  <ExtensionList>
+    <Extension Id="com.fullmarquee.illustrator.panel" Version="1.2.0"/>
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList><Host Name="ILST" Version="[28.0,28.99]"/></HostList>
+    <LocaleList><Locale Code="All"/></LocaleList>
+    <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="11.0"/></RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.fullmarquee.illustrator.panel">
+      <DispatchInfo>
+        <Resources><MainPath>./index.html</MainPath></Resources>
+        <Lifecycle><AutoVisible>false</AutoVisible></Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>全部框选</Menu>
+          <Geometry>
+            <Size><Height>278</Height><Width>268</Width></Size>
+            <MinSize><Height>240</Height><Width>220</Width></MinSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

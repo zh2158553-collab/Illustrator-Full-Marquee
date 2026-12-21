@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+html{height:100%;background:#323234;color:#f1f1f3;font:12px/1.5 "Microsoft YaHei UI","Microsoft YaHei",sans-serif;user-select:none}
+body{margin:0}
+main{max-width:440px;margin:auto;padding:14px 15px}
+.intro{display:flex;align-items:center;gap:14px;margin:0 0 15px}
+.intro svg{flex-shrink:0}
+strong{font-size:14px;font-weight:600;letter-spacing:.04em}
+p{margin:3px 0 0;font-size:12px;color:#c8c8cc}
+button{display:flex;justify-content:center;align-items:center;gap:8px;border:0;border-radius:5px;width:100%;height:34px;font:600 13px "Microsoft YaHei UI",sans-serif;color:#10273d;cursor:pointer;background:#82c6ff}
+button:hover{background:#a3d5ff}
+button:active{background:#64b8ff}
+button:disabled{cursor:default;background:#3f5265;color:#bcddff}
+button:focus-visible,input:focus-visible+.switch{outline:2px solid white;outline-offset:2px}
+label{display:flex;width:fit-content;align-items:center;gap:8px;margin:15px 0;cursor:pointer}
+input{position:absolute;opacity:0;pointer-events:none}
+.switch{background:#6a6a6d;width:28px;height:16px;border-radius:10px;padding:3px;transition:background .12s}
+.switch:before{content:"";display:block;width:10px;height:10px;background:white;border-radius:100%;transition:transform .12s}
+input:checked+.switch{background:#2684d6}
+input:checked+.switch:before{transform:translateX(12px)}
+.shortcuts{border-top:1px solid #4a4a4e;padding-top:13px;color:#dbdbdf;display:flex;justify-content:space-between;gap:4px;flex-wrap:wrap}
+.shortcuts span{white-space:nowrap}
+kbd{display:inline-block;background:#424245;border:1px solid #606063;border-radius:4px;font:12px/18px "Segoe UI",sans-serif;padding:0 5px;text-align:center;color:#fafafa;margin-right:1px}
+#note{margin:12px 0 0;font-size:11.5px;line-height:1.6;word-break:break-word}
+#note[data-state="error"]{color:#ffbc8c}
+#note[data-state="active"]{color:#8dccff}
+@media(max-width:245px),(max-height:255px){main{padding:10px}.intro{gap:9px;margin-bottom:10px}.intro svg{width:65px;height:46px}label{margin:11px 0}.shortcuts{font-size:11px;padding-top:10px}kbd{font-size:11px;padding:0 4px}#note{margin-top:9px}}
+.options{display:flex;justify-content:space-between;align-items:center;gap:4px}
+.version{display:block;margin-top:5px;text-align:right;color:#a9a9ae;font:11px/1.2 "Segoe UI",sans-serif}
