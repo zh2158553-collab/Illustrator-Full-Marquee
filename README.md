@@ -9,7 +9,7 @@
 - Windows 10 / 11 x64，需有 .NET Framework 4.8。
 - Adobe Illustrator 2024（28.x），按 28.7 中文版的画布窗口结构开发，使用 CEP 11。
 - 不支持 macOS。其他 Illustrator 版本未经验证。
-- v1.2 已通过离线模拟测试，尚未完成 Illustrator 内的完整流程验证。首次试用建议先保存工作，在文档副本上操作。
+- v1.2 已通过离线模拟测试，并已在 Adobe Illustrator 2024（28.x）中完成完整流程实测。首次试用仍建议先保存工作。
 
 ## 安装
 
